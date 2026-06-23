@@ -1,13 +1,13 @@
 name: apk_signature
 description: "A Flutter plugin for reading Android APK signing certificate hashes."
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/guominfang/apk_signature
 
 repository: https://github.com/guominfang/apk_signature
 issue_tracker: https://github.com/guominfang/apk_signature/issues
 
 environment:
-  sdk: ^3.12.2
+  sdk: ^3.4.0
   flutter: '>=3.3.0'
 
 platforms:
